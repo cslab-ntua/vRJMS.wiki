@@ -1,5 +1,3 @@
-## Configuration
-
 Specifications about resource management are provided by the user through a **yaml** file that contains the following scopes: 
 
 * ***Application Path***: This is the location of the application executables.
